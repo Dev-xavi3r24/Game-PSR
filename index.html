@@ -4,10 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Game PSR</title>
+    <link rel="stylesheet" href="/Game-PSR/styles.css">
+    <script defer src="/Game-PSR/app.js"></script>
 </head>
 <body>
+    <main class="game">
     <h1>This is a Paper, Scissors and Rock game. </h1>
+    <h1>Win 5 times to win the game!</h1>
+    <div class="choices">
+        <button class="rock" data-choice="rock">Rock</button>
+        <button class="paper" data-choice="paper">Paper</button>
+        <button class="scissors" data-choice="scissors">Scissors</button>
+    </div>
 
-    <script src="app.js"></script>
+    <div class="results">
+        <div class="score">Player <br><span id="human-score">0</span></div>
+        <div class="score">Computer <br><span id="computer-score">0</span></div>
+        <div class="score">Ties <br><span id="ties-score">0</span></div>
+    </div>
+    <div class="message" id="message"> Choose your option!</div>
+    <div class="result" id="result"></div>
+
+    <button class="restart" id="restart-btn">Restart Game</button>
+    </main>
 </body>
 </html>
