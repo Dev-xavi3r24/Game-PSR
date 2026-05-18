@@ -2,4 +2,4 @@
 
 In this exercise I used the JS in  the game Paper, Scissors and Rock. 
 
-I used some functions and variables so as some conditionals. 
+This a mmodified game from the previous I had created, in this new version I have added some UI so the game now is more visual.  
